@@ -1,0 +1,21 @@
+{
+  "name": "obliq-wdk-transfer-usdt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "USDT transfer through Tether WDK. The user pays the network fee in USDT through the OBLIQ paymaster.",
+  "scripts": {
+    "quote": "tsx index.ts quote",
+    "start": "tsx index.ts transfer",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tetherto/wdk-wallet-solana-gasless": "1.0.0-beta.10",
+    "dotenv": "16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "tsx": "4.23.0",
+    "typescript": "5.9.3"
+  }
+}
